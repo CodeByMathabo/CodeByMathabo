@@ -43,7 +43,7 @@ I am currently expanding my knowledge in container orchestration and cloud servi
 ---
 
 ## Projects:
-Here are a few projects I built to practice my coding skills and solve real-world operational problems.
+Here are a few projects I built to solve real-world operational problems.
 
 * **[LoadSheet](https://github.com/CodeByMathabo/LoadSheet)**
   * **Focus:** Data Structures, Algorithms & Dispatch Automation
