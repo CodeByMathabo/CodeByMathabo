@@ -19,74 +19,79 @@ I am currently expanding my knowledge in container orchestration and cloud servi
 
 #### Infrastructure & Operations
 
- * **Deployment & Cloud:** Docker, AWS Cloud basics, Azure Cloud basics
+ * **Deployment & Cloud:** Docker, AWS Cloud basics, Azure Cloud basics, CI/CD
 
  * **OS & Scripting:** Linux (Ubuntu), Bash Scripting
 
- * **Version Control & CI/CD:** Git, Automated testing principles
+ * **Version Control & Documentation:** Git, Technical Process Documentation
 
 #### Application Architecture
 
- * **Back-End:** Java, Spring Boot, PHP, C#, .NET
+ * **Back-End:** Java, JDBC, C#, .NET, Blazor
    
- * **Front-End:** HTML, CSS, React.js, JavaScript, Node.js
+ * **Front-End:** HTML, CSS, JavaScript
    
- * **Database:** SQL (PostgreSQL, MySQL, Microsoft SQL Server)
+ * **Database:** SQL (MySQL, SQLite, PostgreSQL, Microsoft SQL Server)
    
- * **Testing:** JUnit, Postman, REST Assured, Cucumber.
+ * **Testing & Build Tools:** JUnit, Maven, Postman, REST Assured, Mockito, Cucumber
    
  * **Foundation in building:** Web Apps, Mobile Apps, Standalone Apps, Websites, REST APIs
    
 ---
 
 ## Projects:
-Here are a few projects I built to practice my coding skills and learn new concepts. 
+Here are a few projects I built to practice my coding skills and solve real-world operational problems.
 
-* **[VeloSales](https://github.com/CodeByMathabo/Velosales)**
-* **Focus:** REST API
-  
-  *A standalone tool that independently tracks how fast products are selling, especially in a e-commerce entity, it helps a business to keep the correct amount of stock in their warehouse or inventory.*
-  
-* **Tech:** Java, simple Spring Boot, PostgreSQL, JUnit, Mockito, Swagger UI.
+* **[LoadSheet](https://github.com/CodeByMathabo/LoadSheet)**
+  * **Focus:** Data Structures, Algorithms & Dispatch Automation
+
+  *Built a Java web tool that helps warehouse dispatchers sort daily parcel orders and generate driver load sheets. Instead of loading vans by hand and risking overloaded vehicles or drivers backtracking between towns, the program ranks urgent parcels first, packs vehicles within their safe weight limits, and orders delivery stops into a logical route.*
+
+  * **Tech:** Java, MySQL, JDBC, HTML/CSS, JUnit, Maven, Docker
+
+* **[JointFund](https://github.com/CodeByMathabo/JointFund)**
+  * **Focus:** Object-Oriented Design & Ledger Integrity
+
+  *Built a Java web application for managing shared group savings, tracking member deposits, and handling rotational payouts. To stop disputes over missed payments or altered records, the app calculates late fees automatically and uses SHA-256 hash chaining to flag any manual edits made to saved transactions.*
+
+  * **Tech:** Java, SQLite, JDBC, HTML/CSS, JUnit, Maven
 
 * **[Kaizen Flow](https://github.com/CodeByMathabo/Kaizen-Flow)**
- * **Focus:** DevOps Automation & Zero-Touch Recovery
+  * **Focus:** Infrastructure Automation & Server Auto-Recovery
 
- *A localized DevOps proof-of-concept demonstrating automated system recovery. I built a private Docker network simulating a central database and remote branch, with a continuous monitoring Bash script that detects simulated connection timeouts and autonomously executes host-level container reboots without manual IT intervention.*
- 
-* **Tech:** Docker, Bash, YAML, Linux (Ubuntu), Nginx
+  *Built a private Docker network simulating central and remote branch servers (similar to Home Affairs offices) that frequently drop connections. Wrote a continuous monitoring Bash script that checks server health every few seconds and automatically restarts broken containers without needing manual IT intervention.*
+
+  * **Tech:** Docker, Bash, YAML, Linux (Ubuntu), Nginx
+
+* **[VeloSales](https://github.com/CodeByMathabo/Velosales)**
+  * **Focus:** Modular REST API & Design Patterns
+
+  *Built a Java backend API that calculates how fast store items are selling from past sales numbers. Used the Strategy Pattern to keep the maths formulas separate from the main code, making it easy to swap between normal weekly sales formulas and holiday sales formulas without rewriting the whole app.*
+
+ > **Disclaimer:** Hosted using an Vercel Free Tier Subscription. Because my free tier credits have a limited lifespan after specific period, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
+    
+  * **Tech:** Java, Spring Boot, PostgreSQL, JUnit, Mockito, Swagger UI
 
 * **[Mofani](https://github.com/CodeByMathabo/Mofani)**
-  * **Focus:** Identity Management & Database Security
-    
-  *A cloud-based Disaster Management System for donor data of The Gift Of The Givers Foundation. I focused heavily on the security infrastructure, implementing strict Role-Based Access Control (RBAC) to govern environment access and secure private records against unauthorized exposure.*
-  
-  * **Tech:** Azure SQL, C#, Identity Management
- 
+  * **Focus:** Role-Based Access Control (RBAC) & Data Security
+
+  *Built a cloud-based disaster management system for handling donor records for The Gift of the Givers Foundation. Focused on protecting sensitive donor information by setting up strict user roles and permissions so staff can only view or edit the exact records their job requires.*
+
+> **Disclaimer:** Hosted using an Azure Student Subscription. Because my student credits have a limited lifespan after graduation, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
+
+  * **Tech:** C#, Azure SQL, Identity Management
+
 * **[Toro Track](https://github.com/CodeByMathabo/ToroTrack)**
-  * **Focus:** Containerization & Environment Migrations
-    
-  *Collaborated on integrating a .NET application into cloud environments for Toro Informatics (Pty)Ltd. My primary operational focus was managing safe database versioning using Entity Framework migrations and containerizing the application via Docker to ensure stable, isolated deployments.*
-  
-  * **Tech:** Docker, C#, .NET 8, Entity Framework
+ * **Focus:** Role-Based Access Control (RBAC), Workflow Automation & Asset Tracking
 
-* **[S3entinel](https://github.com/CodeByMathabo/S3entinel)**
-  * **Focus:** Event-Driven Cloud Architecture
-    
-  *An automated cloud utility utilizing AWS services. Configured asynchronous event triggers so that secure file uploads to an S3 bucket automatically trigger a background Lambda function for metadata extraction.*
-  
-  * **Tech:** AWS S3, AWS Lambda, Java
+  *Built a client collaboration and internal project tracking web application for Toro Informatics using C# Blazor and PostgreSQL. Structured the app around four separate portals (Admin, Auditor, Team Member, and Client) so each user only sees the tools and records relevant to their role. Added automated project stage progression where completing Kanban tasks or client sign-offs automatically calculates overall progress, switches the active delivery team, and logs time-stamped audit trails for compliance and software license tracking.*
 
-* **[Grit Ledger](https://github.com/CodeByMathabo/Grit-Ledger)**
- * **Focus:** Fault Tolerance & ACID Compliance
+ > **Disclaimer:** Hosted using an Azure Student Subscription. Because my student credits have a limited lifespan after graduation, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
 
- *Designed a transactional API to simulate a banking environment. Engineered the database logic to enforce strict ACID compliance, preventing race conditions and ensuring data integrity even if the system experiences sudden mid-transaction failures.*
- 
-* **Tech:** SQL, PHP
- 
+  * **Tech:** C#, Blazor, PostgreSQL, Role-Based Access Control (RBAC), Docker
 ---
 
 ## How to reach me:
 I'm always open for new opportunities, or feedback on my projects!
 
-* **Email:** motaung41mathabo@gmail.com 
+* **Email:** motaung41mathabo@gmail.com
