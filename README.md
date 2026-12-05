@@ -87,7 +87,7 @@ Here are a few projects I built to solve real-world operational problems.
 * **[Toro Track](https://github.com/CodeByMathabo/ToroTrack)**
  * **Focus:** Role-Based Access Control (RBAC), Workflow Automation & Asset Tracking
 
-  *Built a client collaboration and internal project tracking web application for Toro Informatics using C# Blazor and PostgreSQL. Structured the app around four separate portals (Admin, Auditor, Team Member, and Client) so each user only sees the tools and records relevant to their role. Added automated project stage progression where completing Kanban tasks or client sign-offs automatically calculates overall progress, switches the active delivery team, and logs time-stamped audit trails for compliance and software license tracking.*
+  *Built a client collaboration and internal project tracking web application for Toro Informatics using C# Blazor and PostgreSQL. Structured the app around four    separate portals (Admin, Auditor, Team Member, and Client) so each user only sees the tools and records relevant to their role. Added automated project stage      progression where completing Kanban tasks or client sign-offs automatically calculates overall progress, switches the active delivery team, and logs time-stamped audit trails for compliance and software license tracking.*
 
  > **Disclaimer:** Hosted using an Azure Student Subscription. Because my student credits have a limited lifespan after graduation, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
 
