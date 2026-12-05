@@ -36,7 +36,7 @@ I am currently expanding my knowledge in container orchestration and cloud servi
    
  * **Database:** SQL (MySQL, SQLite, PostgreSQL, Microsoft SQL Server)
    
- * **Testing & Build Tools:** JUnit, Maven, Postman, REST Assured, Mockito, Cucumber
+ * **Testing & Build Tools:** JUnit, Maven, Postman, REST Assured, Mockito, xUnit
    
  * **Foundation in building:** Web Apps, Mobile Apps, Standalone Apps, Websites, REST APIs
    
@@ -82,7 +82,7 @@ Here are a few projects I built to solve real-world operational problems.
 
 > **Disclaimer:** Hosted using an Azure Student Subscription. Because my student credits have a limited lifespan after graduation, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
 
-  * **Tech:** C#, Azure SQL, Identity Management
+  * **Tech:** C#, Azure SQL, Identity Management, xUnit
 
 * **[Toro Track](https://github.com/CodeByMathabo/ToroTrack)**
  * **Focus:** Role-Based Access Control (RBAC), Workflow Automation & Asset Tracking
@@ -91,7 +91,7 @@ Here are a few projects I built to solve real-world operational problems.
 
  > **Disclaimer:** Hosted using an Azure Student Subscription. Because my student credits have a limited lifespan after graduation, the live link may eventually go offline. Please refer to the repository documentation and architecture specs if the live demo is unavailable.
 
-  * **Tech:** C#, Blazor, PostgreSQL, Role-Based Access Control (RBAC), Docker
+  * **Tech:** C#, Blazor, PostgreSQL, Role-Based Access Control (RBAC), Docker, xUnit
 ---
 
 ## How to reach me:
