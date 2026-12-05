@@ -6,8 +6,8 @@ I graduated in Software Development. My approach to development is methodical, s
 I build software using Object-Oriented Programming (OOP) principles within a full SDLC framework, following Agile methodologies to ensure iterative, high-quality delivery. My workflow integrates SQL, CI/CD pipelines, Git version control, and RBAC security to ensure robust, scalable, and secure applications.
 
 ---
-**Staying Up-to-date:**
-As a developer, I embrace modern tools like AI to stay efficient. When needed, I use AI to accelerate my workflow, but I always verify the logic and understand how it works before integrating it to avoid blindly copying and pasting. I start by writing a clear system design spec so the LLM knows exactly what I need. This discipline prevents me from breaking legacy code and ensures stability. You’ll notice that all my projects in this portfolio are well-documented and include design diagrams.
+**How I Use Modern Tools & AI:**
+I believe a developer should always solve the problem and design the logic first before reaching for any tool. When I do use AI, it is strictly to handle repetitive tasks faster or to refine the structure and wording of technical documentation—never to think for me or replace my own understanding. I review and verify every line of code before using it, never share sensitive or real company data with public AI tools, and take full ownership of everything I build.
 
 ---
 **Current Focus:**
