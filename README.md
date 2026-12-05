@@ -3,14 +3,17 @@ I graduated in Software Development. My approach to development is methodical, s
 
 ---
 **Key Concepts:**
+
 I build software using Object-Oriented Programming (OOP) principles within a full SDLC framework, following Agile methodologies to ensure iterative, high-quality delivery. My workflow integrates SQL, CI/CD pipelines, Git version control, and RBAC security to ensure robust, scalable, and secure applications.
 
 ---
 **How I Use Modern Tools & AI:**
-I believe a developer should always solve the problem and design the logic first before reaching for any tool. When I do use AI, it is strictly to handle repetitive tasks faster or to refine the structure and wording of technical documentation—never to think for me or replace my own understanding. I review and verify every line of code before using it, never share sensitive or real company data with public AI tools, and take full ownership of everything I build.
+
+I believe a developer should always solve the problem and design the logic first before reaching for any tool. When I do use AI, it is strictly to handle repetitive tasks faster or to refine the structure and wording of technical documentation, never to think for me or replace my own understanding. I review and verify every line of code before using it, never share sensitive or real company data with public AI tools, and take full ownership of everything I build.
 
 ---
 **Current Focus:**
+
 I am currently expanding my knowledge in container orchestration and cloud services. While my academic background gave me a practical foundation in Azure, I’m independently learning AWS to keep up with industry standards.
 
 ---
